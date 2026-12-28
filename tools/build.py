@@ -60,8 +60,8 @@ for f in data:
     (d / 'index.html').write_text(page(f), encoding='utf-8')
 
 import sys; sys.path.insert(0, str(Path(__file__).resolve().parent))
-import build_pages
-extra = build_pages.write_all()
+import build_pages, mayorista
+extra = build_pages.write_all() + [mayorista.write()]
 urls = [f'  <url><loc>{SITE}/</loc><lastmod>{today}</lastmod><priority>1.0</priority></url>']
 for f in data:
     urls.append(f"  <url><loc>{SITE}/telas/{f['slug']}/</loc><lastmod>{today}</lastmod><priority>0.8</priority></url>")

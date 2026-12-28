@@ -6,3 +6,5 @@ DIRECCION = 'Jr. San Cristóbal 1566, Gamarra, La Victoria, Lima'
 WHATSAPP = '51981095297'
 # Si se contrata un servicio de formularios (Formspree, etc.), poner aquí su URL de envío para el Libro de Reclamaciones.
 RECLAMOS_ENDPOINT = ''
+# Dónde se guardan las cotizaciones de /por-mayor/ (URL que reciba un POST con JSON). Vacío: solo se abre WhatsApp.
+MAYORISTAS_ENDPOINT = ''
