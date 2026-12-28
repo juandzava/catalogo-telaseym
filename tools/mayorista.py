@@ -182,7 +182,7 @@ def write():
 <main>
 <section class="hero"><div class="t"><h1>Telas por rollo para tu taller o tu marca</h1><p>Elige tus rollos, mira cuánto cuestan y recibe tu cotización por WhatsApp.</p><a class="go" href="#telas">Elegir mis telas</a></div>
 <div class="rollos" aria-hidden="true">{''.join(f'<span><img src="/{e(por_slug[s]["hero"])}" alt=""></span>' for s in PORTADA if s in por_slug)}</div></section>
-<section class="datos"><ul class="w"><li><b>{len(data)} telas importadas</b><span>Licras, sastrería, linos, encajes y satines</span></li><li><b>Desde 1 rollo</b><span>S/1 menos por metro que el precio por menor</span></li><li><b>Lima y provincia</b><span>Entrega en Lima o en la courier que elijas</span></li></ul></section>
+<section class="datos"><ul class="w"><li><b>Más de 30 años en el mercado</b><span>Importamos telas de moda para vestidos, sastre y blusas</span></li><li><b>Desde 1 rollo</b><span>S/1 menos por metro que el precio por menor</span></li><li><b>Lima y provincia</b><span>Entrega en Lima o en la courier que elijas</span></li></ul></section>
 <div class="w cot"><section id="telas"><h2>Arma tu pedido</h2><p class="intro">Agrega los rollos que necesitas. Los colores los eliges después con una vendedora.</p>
 <div class="chips" role="group" aria-label="Tipo de tela">{''.join(f'<button type="button" data-cat="{k}" aria-pressed="{"true" if k == "todas" else "false"}">{e(l)}</button>' for k, l in CATS)}</div>
 <ul>{''.join(fila(f) for f in data)}</ul></section>
